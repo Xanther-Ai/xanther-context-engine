@@ -2,6 +2,8 @@
 
 # Xanther Context Engine (XCE)
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-xanther-ai-xanther-context-engine-11d46224/badge.svg)](https://www.tensorblock.co/mcp/servers/github-xanther-ai-xanther-context-engine-11d46224)
+
 ### Your coding agent stops guessing.
 
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
